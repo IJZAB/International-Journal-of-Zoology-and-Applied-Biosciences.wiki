@@ -1,0 +1,1 @@
+International Journal of Zoology and Applied Biosciences (IJZAB) is a scholarly, Peer-reviewed and Open-Access e-journal ([ISSN: 2455-9571](https://portal.issn.org/resource/issn/2455-9571)). IJZAB aims to publish original quality research and review articles in the latest fields of Biological Sciences. The Journal is published bi-monthly by Rishan Publications.
